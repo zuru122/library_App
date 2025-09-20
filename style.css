@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  padding: 40px;
+}
+
+.header {
+  font-family: "Poppins", "Times New Roman", Times, serif;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #9ecad6;
+}
+
+.logo {
+  color: #9ecad6;
+  font-weight: 900;
+  font-size: 1rem;
+}
+
+/*Design card  */
+
+/* prevent the template from showing on screen */
+
+.card.template {
+  display: none;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fill,
+    minmax(250px, 1fr)
+  ); /* flexible grid */
+  gap: 20px;
+  background-color: #ffeaea;
+  max-width: 75%;
+  margin: 0 auto;
+  padding: 20px;
+  justify-items: center; /* centers fixed-size cards */
+}
+
+.card {
+  width: 250px; /* fixed width */
+  height: 250px; /* fixed height */
+  background-color: #f5cbcb;
+  padding: 2rem;
+  border-radius: 10px;
+  transition: 0.3s all;
+  display: flex;
+  flex-direction: column; /* keeps content inside aligned */
+  justify-content: space-between; /* distributes inner items */
+}
+.card:hover {
+  transform: translateY(-10px);
+  cursor: pointer;
+}
+.card:active {
+  transform: translateY(10px);
+  cursor: pointer;
+}
+.book-title {
+  margin-bottom: 20px;
+}
+
+.author,
+.pages {
+  margin-bottom: 10px;
+}
+
+.status {
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 10px;
+  border: none;
+  /* background-color: ; */
+  border-radius: 5px;
+  background-color: red;
+  outline: none;
+  color: #fff;
+  cursor: pointer;
+}
+.btn-read-unread {
+  background-color: #ec7f7f;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Display the book form */
+.book-form-container {
+  background-color: rgba(0, 0, 0, 0.3);
+  position: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+
+  display: none;
+}
+.book-form {
+  font-family: "Poppins";
+  background-color: #f5cbcb;
+  border-radius: 5px;
+  padding: 30px 50px;
+  width: 300px;
+  max-width: 100%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: 0.3s all;
+  position: relative;
+}
+.book-form:hover {
+  transform: translateY(-10px);
+}
+
+input {
+  outline: none;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.btn-form--save {
+  text-transform: uppercase;
+  color: #ec7f7f;
+  font-weight: 700;
+  margin-top: 10px;
+  background-color: #ffeaea;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-form--save:hover {
+  background-color: #fff;
+  /* color: #f5cbcb; */
+}
+
+.close-btn {
+  display: block;
+  background-color: #fff;
+  padding: 10px;
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  color: #000;
+  cursor: pointer;
+  font-weight: 700;
+  border: none;
+  border-radius: 5px;
+}
+
+.close-btn:hover {
+  color: red;
+}
+
+.form-check-status {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.check-status {
+  margin-right: 10px;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
