@@ -8,10 +8,10 @@ const saveBook = document.querySelector(".btn-form--save");
 const card = document.querySelector(".card");
 
 // Book form
-const bookTitle = document.querySelector(".book-title").value;
-const bookAuthor = document.querySelector(".author").value;
-const bookPageNumber = document.querySelector(".page-number").value;
-const bookStatus = document.querySelector(".check-status").checked;
+// const bookTitle = document.querySelector(".book-title").value;
+// const bookAuthor = document.querySelector(".author").value;
+// const bookPageNumber = document.querySelector(".page-number").value;
+// const bookStatus = document.querySelector(".check-status").checked;
 
 const form = document.querySelector("#bookForm");
 
